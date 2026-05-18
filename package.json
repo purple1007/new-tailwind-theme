@@ -18,7 +18,7 @@
   "author": "Phil Kurth <phil@philkurth.com.au>",
   "license": "MIT",
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.1",
+    "@tailwindcss/postcss": "^4.3.0",
     "browser-sync": "^3.0.4",
     "browser-sync-webpack-plugin": "^2.2.2",
     "cross-env": "^10.1.0",
