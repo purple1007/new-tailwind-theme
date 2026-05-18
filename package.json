@@ -35,6 +35,6 @@
   "dependencies": {
     "autoprefixer": "^10.4.16",
     "postcss": "^8.5.14",
-    "tailwindcss": "4.2.1"
+    "tailwindcss": "4.3.0"
   }
 }
